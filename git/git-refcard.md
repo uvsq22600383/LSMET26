@@ -9,9 +9,9 @@
 TODO: compléter avec les 2 façons de créer un dépôt localement
 git init 
 ## Enregistrer les modifications pour la validation
-
+git add ou git rm ou git mv
 ## Consulter l'état des fichiers
-
+il faut utiliser git status
 ## Examiner les changements
 
 ## Créer une nouvelle version
