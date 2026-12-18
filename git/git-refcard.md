@@ -7,7 +7,7 @@
 
 ## Créer un dépôt
 TODO: compléter avec les 2 façons de créer un dépôt localement
-
+git init 
 ## Enregistrer les modifications pour la validation
 
 ## Consulter l'état des fichiers
